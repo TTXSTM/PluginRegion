@@ -1,0 +1,33 @@
+name: Region
+main: dev.lussuria.region.RegionPlugin
+version: 1.0.0
+api-version: '1.21'
+authors: [lussuria]
+
+commands:
+  region:
+    description: Region management command
+    usage: /region
+
+permissions:
+  region.menu:
+    description: Open region menus
+    default: op
+  region.add:
+    description: Add users to region whitelist
+    default: op
+  region.remove:
+    description: Remove users from region whitelist
+    default: op
+  region.whitelist:
+    description: List region whitelist
+    default: op
+  region.create:
+    description: Create and redefine regions, use wand
+    default: op
+  region.flag:
+    description: Change region flags
+    default: op
+  region.bypass:
+    description: Ignore all region protections
+    default: false

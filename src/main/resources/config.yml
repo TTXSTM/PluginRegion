@@ -1,0 +1,13 @@
+mysql:
+  host: "127.0.0.1"
+  port: 3306
+  database: "minecraft"
+  user: "region_user"
+  password: "region_pass"
+  pool-size: 10
+
+wand-name: "&aRegion Wand"
+
+features:
+  particle-preview: true
+  enter-title: true
